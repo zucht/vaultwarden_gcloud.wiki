@@ -1,4 +1,4 @@
-### I get the message too many redirects
+### I get the message too many redirects when opening vaultwarden in my browser
 
 This happens for some reason when the DNS record in Cloudflare is set to Proxied and SSL/TLS encryption mode is set anything other then Full (strict). So you have two options to fix this:
 
