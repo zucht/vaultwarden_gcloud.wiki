@@ -4,4 +4,4 @@ This happens for some reason when the DNS record in Cloudflare is set to Proxied
 
 1. Disable Proxied DNS -> Go to Cloudflare Dashboard -> Select domain -> Select DNS -> Click Edit at Actions for the Vaultwarden A Record -> Untick Proxied and click Save.
 
-2. Set SSL/TLS encryption mode to Full (strict) -> Go to Cloudflare Dashboard -> Select domain -> Select SSL/TLS -> Select Overview -> Set SSL/TLS encryption mode to Full (strict)
+2. Set SSL/TLS encryption mode to Full (strict) -> Go to Cloudflare Dashboard -> Select domain -> Select SSL/TLS -> Select Overview -> Set SSL/TLS encryption mode to Full (strict).
